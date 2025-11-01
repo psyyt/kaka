@@ -88,13 +88,13 @@
 <body>
 
   <script>
-    /* 🌠 Tambahkan semua foto */
+    /* 🌠 Tambahkan semua  */
     const photoUrls = [];
     for (let i = 1; i <= 23; i++) {
-      photoUrls.push(`url('foto${i}.jpeg')`);
+      photoUrls.push(`url('${i}.jpeg')`);
     }
 
-    // 🔁 Duplikasi foto
+    // 🔁 Duplikasi 
     const duplicates = 1; // ubah ini kalau mau lebih banyak (misal 10 → 230 foto total)
     for (let d = 0; d < duplicates; d++) {
       for (let i = 0; i < photoUrls.length; i++) {
@@ -160,7 +160,7 @@
     }
 
     /* 💞 Kata cinta */
-    const N = 50;
+    const N = 20;
     const message = "SEMANGAT ANAK ABID";
     for (let i = 0; i < N; i++) {
       const word = document.createElement('div');
@@ -175,3 +175,4 @@
   </script>
 </body>
 </html>
+
